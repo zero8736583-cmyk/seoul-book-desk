@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SeoulDesk — Book Korean Hair Salons, Personal Color, Photo Studios &amp; More in English</title>
-<meta name="description" content="SeoulDesk is your personal Korea booking concierge — all of South Korea, from Seoul and Busan to Jeju, Gyeongju and Jeonju. Pick a corner — Hair &amp; Beauty, Personal Color, Photo Studio, Hanbok &amp; Experience, Restaurant &amp; Cafe or a quick Phone Inquiry — and we contact the venue in Korean, confirm your reservation and send an English confirmation card. Zero-deposit venues only — no prepayment, no Korean ID check. From $10.">
+<meta name="description" content="SeoulDesk is your personal Korea booking concierge — all of South Korea, from Seoul and Busan to Jeju, Gyeongju and Jeonju. Pick a corner — Hair &amp; Beauty, Personal Color, Photo Studio, Hanbok &amp; Experience, Restaurant &amp; Cafe or a quick Phone Inquiry — and we contact the venue in Korean, confirm your reservation and send an English confirmation card. Zero-deposit venues only — no prepayment, no Korean ID check. From $10. New on Fiverr: a Custom Korea Local Map — a custom 1, 3 or 5-day local route and food guide PDF with Naver Map names in Korean, from $15.">
 <meta name="theme-color" content="#FBF6EF">
 <link rel="canonical" href="https://zero8736583-cmyk.github.io/seoul-book-desk/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="SeoulDesk — Your Personal Korea Booking Concierge">
-<meta property="og:description" content="Hair &amp; beauty, personal color, photo studios, hanbok, restaurants &amp; cafés and phone inquiries across South Korea — Seoul, Busan, Jeju &amp; more. Booked in Korean, confirmed in English. Zero-deposit venues only. From $10.">
+<meta property="og:description" content="Hair &amp; beauty, personal color, photo studios, hanbok, restaurants &amp; cafés and phone inquiries across South Korea — Seoul, Busan, Jeju &amp; more. Booked in Korean, confirmed in English. Zero-deposit venues only. From $10. Plus a Custom Korea Local Map on Fiverr — a custom local route PDF from $15.">
 <meta property="og:url" content="https://zero8736583-cmyk.github.io/seoul-book-desk/">
 <meta property="og:image" content="https://zero8736583-cmyk.github.io/seoul-book-desk/assets/hero.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -299,6 +299,32 @@ ul{margin:0;padding:0;list-style:none;}
 .bgm-txt strong{font-size:12.5px;font-weight:600;letter-spacing:.01em;white-space:nowrap;}
 .bgm-txt em{font-style:normal;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);white-space:nowrap;}
 
+/* Custom Korea Local Map — second Fiverr gig section */
+.mapgig{background:var(--sand);}
+.map-card{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(26px,3.6vw,54px);align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:28px;padding:clamp(26px,3.4vw,50px);box-shadow:var(--shadow);position:relative;overflow:hidden;}
+.map-card::before{content:"";position:absolute;left:0;top:0;right:0;height:4px;background:linear-gradient(90deg,var(--accent),var(--gold));}
+.map-copy .eyebrow{margin-bottom:14px;}
+.map-copy h2{font-size:clamp(30px,3.5vw,46px);letter-spacing:-.015em;line-height:1.08;margin-bottom:14px;}
+.map-copy h2 em{font-style:italic;font-weight:500;color:var(--accent);}
+.map-lead{color:var(--muted);font-size:clamp(16px,1.5vw,18px);line-height:1.6;max-width:52ch;}
+.map-pills{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 16px;}
+.map-pills li{display:flex;align-items:baseline;gap:8px;font-family:var(--mono);font-size:12.5px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--ink-soft);background:var(--cream);border:1px solid var(--line-strong);border-radius:999px;padding:9px 17px 10px;line-height:1;white-space:nowrap;}
+.map-pills li b{font-family:var(--serif);font-size:21px;font-weight:600;letter-spacing:-.01em;color:var(--ink);text-transform:none;}
+.map-pills li.hot{background:var(--accent);border-color:var(--accent);color:#FFE9DC;box-shadow:0 14px 26px -14px rgba(169,68,56,.7);}
+.map-pills li.hot b{color:#FFF9F3;}
+.map-feats{display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;margin-bottom:14px;}
+.map-rules{font-size:13px;line-height:1.5;color:var(--muted);margin:0 0 22px;}
+.map-feats li{display:flex;gap:9px;font-size:14.5px;line-height:1.45;color:var(--ink-soft);}
+.map-feats li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold);flex:0 0 auto;margin-top:7px;}
+.map-cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;}
+.map-cta .btn{white-space:normal;text-align:left;line-height:1.25;}
+.map-cta small{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);line-height:1.65;max-width:31ch;}
+.map-visual{margin:0;position:relative;}
+.map-visual .shot{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--cream);box-shadow:0 26px 54px -26px rgba(28,23,20,.45);transform:rotate(.6deg);}
+.map-visual img{width:100%;height:auto;display:block;}
+.map-visual figcaption{display:flex;align-items:center;gap:8px;margin-top:14px;font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
+.map-visual figcaption::before{content:"";width:22px;height:1px;background:var(--accent);display:inline-block;flex:0 0 auto;}
+
 /* Reveal animation (JS adds .rv-ready) */
 .rv-ready .rv{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.6,.2,1),transform .7s cubic-bezier(.2,.6,.2,1);}
 .rv-ready .rv.in{opacity:1;transform:none;}
@@ -319,6 +345,9 @@ ul{margin:0;padding:0;list-style:none;}
   .gal-tile{height:360px;}
 }
 @media (max-width:920px){
+  .map-card{grid-template-columns:1fr;gap:26px;}
+  .map-visual{order:-1;}
+  .map-copy .eyebrow{margin-bottom:12px;}
   .nav{display:none;}
   .hero-grid{grid-template-columns:1fr;min-height:0;}
   .hero-copy{padding:36px 28px 36px;}
@@ -387,6 +416,20 @@ ul{margin:0;padding:0;list-style:none;}
   .how-media{border-radius:20px;}
   .how-badge{left:11px;right:11px;bottom:11px;padding:11px 13px;}
   .how-badge strong{font-size:13px;}
+  .map-card{padding:24px 20px 24px;border-radius:22px;}
+  .map-brk{display:none;}
+  .map-copy h2{font-size:28px;}
+  .map-pills{gap:6px;margin:18px 0 14px;}
+  .map-pills li{font-size:11px;padding:8px 13px 9px;gap:6px;}
+  .map-pills li b{font-size:18px;}
+  .map-feats{grid-template-columns:1fr;gap:7px;margin-bottom:12px;}
+  .map-feats li{font-size:14px;}
+  .map-rules{font-size:12.5px;margin-bottom:18px;}
+  .map-cta{gap:10px;}
+  .map-cta .btn{width:100%;white-space:normal;text-align:center;justify-content:center;padding:15px 18px;font-size:14.5px;}
+  .map-cta small{max-width:none;}
+  .map-visual .shot{border-radius:14px;transform:none;}
+  .map-visual figcaption{font-size:10px;letter-spacing:.08em;}
   .bgm-btn{right:10px;bottom:10px;padding:6px 12px 6px 9px;gap:7px;}
   .bgm-txt strong{font-size:11px;}
   .bgm-txt em{font-size:8px;}
@@ -413,6 +456,7 @@ ul{margin:0;padding:0;list-style:none;}
       <a href="#why">Why SeoulDesk</a>
       <a href="#services">Services</a>
       <a href="#pricing">Pricing</a>
+      <a href="#local-map">Local Map</a>
       <a href="#how">How it works</a>
       <a href="#faq">FAQ</a>
     </nav>
@@ -753,6 +797,39 @@ ul{margin:0;padding:0;list-style:none;}
   </div>
 </section>
 
+<!-- ============ CUSTOM KOREA LOCAL MAP (second Fiverr gig) ============ -->
+<section class="section mapgig" id="local-map">
+  <div class="wrap">
+    <div class="map-card rv">
+      <div class="map-copy">
+        <p class="eyebrow">New on Fiverr · Custom Korea Local Map</p>
+        <h2>Booked your salon?<br class="map-brk">Now plan the <em>whole day</em>.</h2>
+        <p class="map-lead">A second, separate Fiverr gig from the booking desk: tell us your dates, taste and pace, and get a custom local map as an English PDF — real places in walking order, with Naver Map names in Korean so your phone finds them.</p>
+        <ul class="map-pills" aria-label="Custom Korea Local Map packages">
+          <li><b>$15</b> 1-Day Route</li>
+          <li class="hot"><b>$25</b> 3-Day Map &amp; Food Guide</li>
+          <li><b>$40</b> 5-Day All-Korea</li>
+        </ul>
+        <ul class="map-feats">
+          <li>5–6 verified local stops a day</li>
+          <li>Naver Map names (KR + EN)</li>
+          <li>Korean ordering cards for staff</li>
+          <li>Any city in South Korea</li>
+        </ul>
+        <p class="map-rules">Pure custom planning &amp; PDF — no tour-package resale, no flight or hotel ticketing.</p>
+        <div class="map-cta">
+          <a class="btn btn-primary" href="https://www.fiverr.com/seouldesk_book" target="_blank" rel="noopener noreferrer">Custom Korea Local Map · From $15 <span class="arr" aria-hidden="true">→</span></a>
+          <small>Second gig opening soon — message us on Fiverr meanwhile</small>
+        </div>
+      </div>
+      <figure class="map-visual">
+        <div class="shot"><img src="assets/map_sample_preview.jpg" width="1600" height="1131" loading="lazy" alt="Two sample pages of a Seoul one-day local route guide: a stop-by-stop timeline with Naver Map names, and Korean ordering cards with romanization"></div>
+        <figcaption>Real sample pages · Seoul 1-Day route</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
 <!-- ============ HOW IT WORKS ============ -->
 <section class="section" id="how">
   <div class="wrap">
@@ -940,6 +1017,7 @@ ul{margin:0;padding:0;list-style:none;}
           <li><a href="#services">Services</a></li>
           <li><a href="#moments">Seoul moments</a></li>
           <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#local-map">Custom Korea Local Map</a></li>
           <li><a href="#faq">FAQ</a></li>
         </ul>
       </div>
@@ -988,6 +1066,31 @@ ul{margin:0;padding:0;list-style:none;}
     {"@type": "Offer", "name": "Basic", "price": "10", "priceCurrency": "USD"},
     {"@type": "Offer", "name": "Standard", "price": "25", "priceCurrency": "USD"},
     {"@type": "Offer", "name": "Premium", "price": "30", "priceCurrency": "USD"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "SeoulDesk — Custom Korea Local Map",
+  "serviceType": "Custom Korea local route and food map — a personalised English PDF guide with Naver Map names in Korean and Korean ordering cards",
+  "url": "https://zero8736583-cmyk.github.io/seoul-book-desk/#local-map",
+  "areaServed": [
+    {"@type": "Country", "name": "South Korea"},
+    {"@type": "City", "name": "Seoul"},
+    {"@type": "City", "name": "Busan"},
+    {"@type": "City", "name": "Jeju"},
+    {"@type": "City", "name": "Gyeongju"},
+    {"@type": "City", "name": "Jeonju"},
+    {"@type": "City", "name": "Daegu"}
+  ],
+  "availableLanguage": "English",
+  "description": "A custom Korea local map built around your dates, pace and taste: 1-day, 3-day or 5-day routes with 5–6 verified local stops a day, Naver Map names in Korean and English, Korean ordering cards with romanization, and dietary and budget notes. Delivered as an English PDF. Pure custom planning — no tour-package resale and no flight or hotel ticketing.",
+  "offers": [
+    {"@type": "Offer", "name": "1-Day Custom Local Route", "price": "15", "priceCurrency": "USD"},
+    {"@type": "Offer", "name": "3-Day Custom Local Map & Food Guide", "price": "25", "priceCurrency": "USD"},
+    {"@type": "Offer", "name": "5-Day All-Korea Itinerary Map", "price": "40", "priceCurrency": "USD"}
   ]
 }
 </script>
